@@ -73,3 +73,14 @@ export default defineConfig([
 ])
 
 ```
+# Frontend
+
+Interfaz React para consultar y administrar el catálogo de cartas Pokémon del backend.
+
+## Desarrollo local
+
+1. Inicia Django desde `Backend` con `python manage.py runserver` (por defecto, en `http://127.0.0.1:8000`).
+2. Desde `Frontend`, instala dependencias con `npm install` y ejecuta `npm run dev`.
+3. Abre la URL que muestra Vite. Las solicitudes a `/api/cartas/` se redirigen al recurso Django `/cartas/`.
+
+El catálogo utiliza el CRUD de Django REST Framework y los campos `nombre`, `rareza` y `precio`. El proxy de desarrollo apunta a `http://127.0.0.1:8000`; `VITE_API_URL` permite definir una base de API distinta cuando el despliegue ya dispone de un proxy inverso.
